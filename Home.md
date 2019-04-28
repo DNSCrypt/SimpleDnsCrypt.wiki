@@ -6,7 +6,7 @@
 
 ## Common Issue
 
-If there is a issue with the `DNSCrypt Service` starting, pleace try starting `WindowsPower Shell` as `administrator` and try the following commands: 
+If there is a issue with the `DNSCrypt Service` starting, please try starting `WindowsPower Shell` as `administrator` and try the following commands: 
 
 ```
 cd "C:\Program Files\bitbeans\Simple DNSCrypt x64\dnscrypt-proxy"
