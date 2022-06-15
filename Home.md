@@ -1,6 +1,6 @@
 ![screenshot](https://raw.githubusercontent.com/bitbeans/SimpleDnsCrypt/master/img/simplednscrypt_256.png)
 
-## [Download SimpleDnsCrypt Here](https://www.ps3cfw.com/cool.php?item=26993484)
+## [Download SimpleDnsCrypt Here](https://github.com/bitbeans/SimpleDnsCrypt/releases)
 
 ------------------------------------------------------
 
